@@ -28,7 +28,7 @@ SECRET_KEY = 'django-insecure-q*u)*2ps7l-lsq4ms^w9ni@x$*$!d&nkvluioi5!+_b=4x&1%#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = [".onrender.com"]
+ALLOWED_HOSTS = ["*"]
 
 CORS_ALLOWED_ORIGINS = []
 

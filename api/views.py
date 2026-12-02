@@ -3,6 +3,8 @@ from rest_framework.response import Response
 from .models import Student
 from .serializers import StudentSerializer
 
+from django.shortcuts import render
+
 # Create your views here.
 
 class StudentList(APIView):
@@ -29,3 +31,6 @@ class StudentList(APIView):
             serializer.save()
             return Response(serializer.data)
         return Response(serializer.errors, status=400)
+
+def home(request):
+    return render(request,"home.html")
